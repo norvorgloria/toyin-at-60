@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toyin at 60</title>
+<meta name="claude:search" content="A joyful, animated birthday and trip invitation website in crimson, gold and Caribbean turquoise for a woman turning 60. It has falling petals, a before and after slider, lessons from her life, a tap to match quiz, a trip price calculator, a sign up form with confetti and a giving page. Similar to an event invitation or travel campaign landing page.">
+<meta name="description" content="Sixty years of Toyin. Seven days of you. Join the Jamaica birthday trip, 5 to 11 April 2027.">
+<meta property="og:title" content="Toyin at 60, Jamaica 2027">
+<meta property="og:description" content="Sixty years of Toyin. Seven days of you.">
+<meta property="og:image" content="assets/gstep.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500;1,9..144,800&family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--crimson:#8e1230;--deep:#3d0716;--gold:#f0b429;--gold2:#ffd36b;--cream:#fff6e4;--teal:#0fa3a0;--teal2:#7fe0d4;--pink:#ff5a78;--ink:#2b1216}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.hand{font-family:'Caveat',cursive;font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px;position:relative}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5}
+#bar{position:fixed;top:0;left:0;height:5px;width:0;z-index:60;background:linear-gradient(90deg,var(--pink),var(--gold),var(--teal))}
+nav{position:fixed;top:5px;left:0;right:0;z-index:50;padding:10px 0;transition:background .3s}
+nav.solid{background:rgba(61,7,22,.94);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center}
+nav b{font-family:'Fraunces',serif;color:var(--gold2);font-size:20px}
+nav a.cta{background:var(--gold);color:var(--deep);padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;animation:wig 3s infinite}
+@keyframes wig{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-5deg) scale(1.06)}94%{transform:rotate(5deg) scale(1.06)}97%{transform:rotate(-3deg)}}
+/* HERO */
+.hero{min-height:100svh;background:radial-gradient(circle at 15% 10%,#c01c40 0,var(--crimson) 35%,var(--deep) 100%);color:#fff;position:relative;overflow:hidden;display:flex;align-items:center;padding:110px 0 60px}
+.hero::before{content:"60";position:absolute;right:-3vw;top:50%;transform:translateY(-50%);font:800 min(60vw,640px)/1 'Fraunces',serif;color:rgba(255,211,107,.07);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.eyebrow{font-weight:700;letter-spacing:.24em;font-size:12px;text-transform:uppercase;color:var(--gold2)}
+.hero h1{font-size:clamp(46px,8.4vw,98px);margin:14px 0 18px}
+.hero h1 em{font-style:italic;color:var(--gold2);display:inline-block;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+.hero p.sub{font-size:20px;max-width:34ch;color:#ffe9c2}
+.hero p.sub b{color:#fff}
+.sleeps{display:flex;gap:10px;margin:26px 0 8px;flex-wrap:wrap}
+.sleeps div{background:rgba(255,255,255,.1);border:1px solid rgba(255,211,107,.5);border-radius:16px;padding:10px 16px;text-align:center;min-width:76px}
+.sleeps b{display:block;font:800 32px 'Fraunces',serif;color:var(--gold2)}
+.sleeps small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#ffe0a0}
+.sleepnote{font-size:14px;color:#ffd9a0;margin-bottom:22px}
+.btn{font-family:inherit;display:inline-block;padding:15px 28px;border-radius:999px;background:var(--gold);color:var(--deep);font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 0 #b7820f}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 9px 0 #b7820f}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #b7820f}
+.btn.alt{background:transparent;color:#fff;border:2px solid var(--gold2);box-shadow:none;margin-left:10px}
+.arch{position:relative;max-width:380px;margin-left:auto}
+.arch img.p{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:999px 999px 24px 24px;border:4px solid var(--gold);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.badge{position:absolute;left:-48px;bottom:-24px;width:140px;height:140px;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge .disc{position:absolute;inset:0;border-radius:50%;background:var(--gold);box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.badge svg{position:absolute;inset:0}
+.badge span{position:absolute;inset:0;display:grid;place-items:center;font:800 40px 'Fraunces',serif;color:var(--crimson);animation:spin 18s linear infinite reverse}
+/* MARQUEE */
+.marq{background:var(--gold);color:var(--deep);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1.2deg);margin:-18px -20px 0;position:relative;z-index:3;border-top:3px solid var(--deep);border-bottom:3px solid var(--deep)}
+.marq div{display:inline-block;animation:slide 26s linear infinite;font:800 22px 'Fraunces',serif;letter-spacing:.04em}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:90px 0;position:relative}
+.rev{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}
+.rev.in{opacity:1;transform:none}
+h2{font-size:clamp(34px,5.6vw,60px);color:var(--crimson)}
+h2 em{color:var(--pink)}
+.kick{font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--teal);margin-bottom:10px}
+/* LETTER */
+.letter{max-width:720px;margin:0 auto}
+.letter p{font-size:21px;margin:0 0 20px}
+.letter .big{font:800 clamp(28px,4.6vw,42px)/1.1 'Fraunces',serif;color:var(--crimson);margin:6px 0 24px}
+.letter mark{background:linear-gradient(transparent 58%,var(--gold2) 58%);color:inherit;padding:0 2px}
+.note{font-size:12.5px;color:#8a6a2a;margin-top:12px}
+/* SLIDER */
+.shift{background:#1d0a10;color:#fff;overflow:hidden}
+#sky{position:absolute;inset:0;background:linear-gradient(180deg,#240c12,#3b1520);transition:background .15s}
+.shift .wrap{z-index:2;text-align:center}
+.shift h2{color:#fff}
+.shift h2 em{color:var(--gold2)}
+.states{position:relative;min-height:290px;max-width:760px;margin:30px auto 10px}
+.state{position:absolute;inset:0;display:grid;place-items:center;padding:0 10px}
+.state ul{list-style:none;text-align:left;font-size:21px;display:grid;gap:12px}
+.state li::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:12px;background:var(--pink)}
+#after li::before{background:var(--gold2)}
+.state h3{font-size:30px;margin-bottom:16px;text-align:center}
+input[type=range]{-webkit-appearance:none;appearance:none;width:min(560px,86%);height:14px;border-radius:99px;background:linear-gradient(90deg,#6b6b78,var(--pink),var(--gold),var(--teal2));outline:none;border:0;padding:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ctext x='3' y='18' font-size='18'%3E%E2%98%80%3C/text%3E%3C/svg%3E") center/26px no-repeat;border:4px solid var(--gold);cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+input[type=range]::-moz-range-thumb{width:36px;height:36px;border-radius:50%;background:#fff;border:4px solid var(--gold);cursor:grab}
+.shift.day,.shift.day .state{color:#2b1216}.shift.day h2{color:#2b1216}.shift.day h2 em{color:var(--crimson)}.shift.day .kick{color:#06706e!important}.shift.day .sliderlbl{color:#06504e}
+.sliderlbl{display:flex;justify-content:space-between;width:min(560px,86%);margin:10px auto 0;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#ffd9a0}
+/* LESSONS */
+.lessons{background:#fff}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:34px}
+.flip{perspective:900px;height:320px;cursor:pointer}
+.flip .in2{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip.on .in2{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:22px;padding:22px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.face.f{background:var(--crimson);color:#fff;border:3px solid var(--gold)}
+.face.f h3{font-size:24px;color:var(--gold2)}
+.face.f small{opacity:.8;font-size:13px}
+.face.b{background:var(--cream);transform:rotateY(180deg);border:3px solid var(--teal);font-size:15px;justify-content:center}
+.num{font:800 54px 'Fraunces',serif;color:rgba(255,211,107,.35)}
+/* TIMELINE */
+.tl{position:relative;max-width:760px;margin:40px auto 0;padding-left:36px}
+.tl::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:4px;border-radius:4px;background:linear-gradient(var(--crimson),var(--gold),var(--teal))}
+.ev{position:relative;margin-bottom:30px}
+.ev::before{content:"";position:absolute;left:-35px;top:6px;width:18px;height:18px;border-radius:50%;background:#fff;border:5px solid var(--gold)}
+.ev b.y{font:800 28px 'Fraunces',serif;color:var(--crimson)}
+.ev p{font-size:17px}
+.ev.now::before{background:var(--pink);border-color:var(--crimson);animation:pulse 1.6s infinite}
+.ev.next::before{background:var(--teal2);border-color:var(--teal);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(255,90,120,.25)}}
+/* POLAROIDS */
+.motion{background:linear-gradient(180deg,var(--cream),#ffe9bd)}
+.polas{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-top:40px}
+.pol{width:210px;background:#fff;padding:10px 10px 14px;box-shadow:0 12px 28px rgba(60,10,20,.25);transition:transform .3s;text-align:center}
+.pol:nth-child(odd){transform:rotate(-4deg)}.pol:nth-child(even){transform:rotate(3.5deg) translateY(14px)}
+.pol:hover{transform:rotate(0) scale(1.08) translateY(-6px);z-index:3}
+.pol img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.pol span{display:block;margin-top:8px;font:700 22px 'Caveat',cursive;color:var(--crimson)}
+/* QUIZ */
+.quiz{background:var(--crimson);color:#fff}
+.quiz h2{color:#fff}.quiz h2 em{color:var(--gold2)}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:30px}
+.pick{border:2px dashed var(--gold2);border-radius:18px;padding:18px 18px 18px 56px;position:relative;cursor:pointer;transition:.25s;font-size:17px;background:rgba(255,255,255,.04);text-align:left;color:#fff;font-family:inherit}
+.pick::before{content:"";position:absolute;left:16px;top:18px;width:26px;height:26px;border-radius:8px;border:2px solid var(--gold2)}
+.pick.on{background:var(--gold);color:var(--deep);border-style:solid;transform:rotate(-1deg) scale(1.02)}
+.pick.on::before{background:var(--crimson);border-color:var(--crimson);content:"✓";color:#fff;display:grid;place-items:center;font-weight:800}
+#verdict{font:800 clamp(24px,4vw,38px)/1.15 'Fraunces',serif;color:var(--gold2);margin-top:30px;min-height:90px}
+/* TRIP */
+.trip{background:linear-gradient(180deg,#e9fbf7,#c9f3ea)}
+.trip h2{color:#06706e}.trip h2 em{color:var(--pink)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.card{background:#fff;border-radius:24px;padding:28px;box-shadow:0 14px 36px rgba(6,112,110,.15);border:2px solid #fff}
+.card h3{font-size:26px;color:var(--crimson);margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed #bfe6df;font-size:16px}
+.row b{text-align:right;color:var(--crimson)}
+.days{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 20px;margin-top:20px}
+.day{flex:0 0 220px;scroll-snap-align:start;background:#fff;border-radius:20px;padding:20px;border-top:8px solid var(--teal);box-shadow:0 8px 22px rgba(6,112,110,.15)}
+.day.big{border-top-color:var(--pink);background:#fff1f3}
+.day small{font-weight:700;letter-spacing:.14em;color:var(--teal);text-transform:uppercase;font-size:11px}
+.day.big small{color:var(--pink)}
+.day h3{font-size:22px;margin:6px 0;color:var(--crimson)}
+.day p{font-size:15px}
+.calc{text-align:center}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.chip{padding:10px 20px;border-radius:99px;border:2px solid var(--teal);background:#fff;font:700 15px 'DM Sans';color:#06706e;cursor:pointer}
+.chip.on{background:var(--teal);color:#fff}
+.price{font:800 clamp(34px,6vw,54px) 'Fraunces',serif;color:var(--crimson);margin:8px 0}
+.stepper{display:inline-flex;align-items:center;gap:14px;margin:6px 0 10px}
+.stepper button{width:40px;height:40px;border-radius:50%;border:2px solid var(--crimson);background:#fff;font:700 22px 'DM Sans';color:var(--crimson);cursor:pointer}
+.stepper span{font:800 28px 'Fraunces',serif;min-width:30px}
+/* FORM */
+.join{background:radial-gradient(circle at 80% 0,#c01c40,var(--deep));color:#fff}
+.join h2{color:#fff}.join h2 em{color:var(--gold2)}
+.formcard{background:#fff;color:var(--ink);border-radius:26px;padding:30px;max-width:620px;margin:32px auto 0;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+label{display:block;font-size:13px;font-weight:700;margin:14px 0 5px;color:var(--crimson)}
+input:not([type=range]),select,textarea{width:100%;padding:13px 14px;border:2px solid #f0d9a0;border-radius:12px;font:inherit;background:#fffdf6}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--gold);border-color:var(--gold)}
+.formcard .btn{width:100%;margin-top:22px}
+.ok{display:none;margin-top:16px;padding:16px;border-radius:12px;background:#e6f8ee;color:#14532d;font-size:16px;text-align:center}
+/* FAQ */
+.faq{max-width:760px;margin:30px auto 0}
+details{background:#fff;border-radius:16px;padding:18px 22px;margin-bottom:12px;border:2px solid #f3e3b8}
+summary{cursor:pointer;font:800 20px 'Fraunces',serif;color:var(--crimson);list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";font-size:28px;color:var(--pink);transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:10px;font-size:16.5px}
+/* GIVE */
+.give{background:var(--cream)}
+.giveg{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.heart{font-size:120px;text-align:center;animation:beat 1.6s infinite;filter:drop-shadow(0 12px 18px rgba(142,18,48,.35))}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.14)}30%{transform:scale(1)}45%{transform:scale(1.1)}}
+.amts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}
+.amts button{padding:16px 6px;border-radius:14px;border:2px solid var(--crimson);background:#fff;font:800 20px 'Fraunces',serif;color:var(--crimson);cursor:pointer;transition:.2s}
+.amts button.on,.amts button:hover{background:var(--crimson);color:#fff;transform:translateY(-3px)}
+footer{background:var(--deep);color:#ffe4ae;text-align:center;padding:60px 20px}
+footer .hand{font-size:38px;color:var(--gold2);line-height:1.1;margin-bottom:10px}
+@media(max-width:820px){
+ .hero .wrap,.cols,.giveg{grid-template-columns:1fr}
+ .arch{margin:0 auto;max-width:300px;order:-1}
+ .badge{left:-20px;width:110px;height:110px}.badge span{font-size:30px}
+ section{padding:64px 0}
+ .btn.alt{margin:12px 0 0}
+ nav b{font-size:17px}
+ .states{min-height:420px}
+}
+</style>
+</head>
+<body>
+<canvas id="petals"></canvas>
+<div id="bar"></div>
+<nav id="nav"><div class="wrap"><b>Toyin at 60</b><a class="cta" href="#join">I am in</a></div></nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="eyebrow">Jamaica · 5 to 11 April 2027 · Riu Ocho Rios</div>
+   <h1>Sixty years of Toyin. <em>Seven days</em> of you.</h1>
+   <p class="sub">Toyin is turning 60 and she wants <b>you</b> on a beach with her. Warm sea, all inclusive everything, and the kind of laughter you forgot you had.</p>
+   <div class="sleeps" id="sleeps"><div><b id="d">0</b><small>Days</small></div><div><b id="h">0</b><small>Hours</small></div><div><b id="m">0</b><small>Mins</small></div><div><b id="s">0</b><small>Secs</small></div></div>
+   <p class="sleepnote">until we land in Jamaica. Your seat is waiting.</p>
+   <a class="btn" href="#join">Save my place</a><a class="btn alt" href="#shift">Why come?</a>
+  </div>
+  <div class="arch">
+   <img class="p" src="assets/gstep.webp" alt="Toyin Dania">
+   <div class="badge"><div class="disc"></div>
+    <svg viewBox="0 0 140 140"><defs><path id="c" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text font-size="13" font-weight="700" fill="#8e1230" letter-spacing="3"><textPath href="#c">28 DEC 1966 · 28 DEC 2026 · </textPath></text></svg>
+    <span>60</span></div>
+  </div>
+ </div>
+</header>
+
+<div class="marq"><div>RENEW ✦ RELAX ✦ RECONNECT ✦ RENEW ✦ RELAX ✦ RECONNECT ✦ RENEW ✦ RELAX ✦ RECONNECT ✦ RENEW ✦ RELAX ✦ RECONNECT ✦ RENEW ✦ RELAX ✦ RECONNECT ✦ RENEW ✦ RELAX ✦ RECONNECT ✦ </div></div>
+
+<section id="letter">
+ <div class="wrap letter rev">
+  <div class="kick">Hello, you</div>
+  <p class="big">Yes, you. The one reading this on your phone, between everything else.</p>
+  <p>Be honest. When did you last take a proper break? Not a weekend of chores in a nicer place. A real one, where nobody needs anything from you and the only decision is <mark>sun lounger or sea</mark>.</p>
+  <p>Toyin has spent nearly 35 years helping other people grow. She has mentored young women, backed entrepreneurs and built programmes across the UK, Nigeria, Ghana and Sierra Leone. Now she is turning 60, and she has decided to celebrate in the way she knows best, by gathering her people.</p>
+  <p>This is your invitation. Not to a party you watch from the edge, but to a week that gives something back to you.</p>
+  <p class="hand" style="font-size:34px;color:var(--pink)">Come as you are. Leave lighter. ↓</p>
+ </div>
+</section>
+
+<section class="shift" id="shift">
+ <div id="sky"></div>
+ <div class="wrap rev">
+  <div class="kick" style="color:var(--teal2)">Drag the sun</div>
+  <h2>From <em>“I am so tired”</em><br>to <em>“I feel like me again”</em></h2>
+  <div class="states">
+   <div class="state" id="before"><div><h3>Your week right now</h3><ul><li>Inbox full, battery low</li><li>Everyone else's happiness on your to do list</li><li>“We must catch up” texts that never become plans</li><li>Rest that always gets pushed to next month</li></ul></div></div>
+   <div class="state" id="after" style="opacity:0"><div><h3>Your week in Jamaica</h3><ul><li>Slow mornings with the sea in front of you</li><li>Laughing until your stomach hurts</li><li>Old friends and family close again, new faces added</li><li>A head that finally has room for big ideas</li></ul></div></div>
+  </div>
+  <input type="range" id="sun" min="0" max="100" value="0" aria-label="Move from your week now to your week in Jamaica">
+  <div class="sliderlbl"><span>Now</span><span>April 2027</span></div>
+ </div>
+</section>
+
+<section class="lessons" id="lessons">
+ <div class="wrap">
+  <div class="rev"><div class="kick">Why she is worth the flight</div>
+  <h2>Five things you will <em>catch</em> from Toyin</h2>
+  <p style="font-size:19px;max-width:640px;margin-top:14px">Spend a week near her and her way of living rubs off. Tap a card to see where each lesson comes from.</p></div>
+  <div class="grid5 rev">
+   <div class="flip"><div class="in2"><div class="face f"><div class="num">01</div><h3>Make being different count</h3><small>Tap to flip</small></div><div class="face b"><p>At her first school in Essex, her Head Teacher Mr Inman taught her that being different was a special weapon. You stand out, so make it count.</p></div></div></div>
+   <div class="flip"><div class="in2"><div class="face f"><div class="num">02</div><h3>Spot a need, bring a skill</h3><small>Tap to flip</small></div><div class="face b"><p>By fifteen she was the family hairdresser. She styled hair, earned money and shared half with her big sister. Enterprise started at home.</p></div></div></div>
+   <div class="flip"><div class="in2"><div class="face f"><div class="num">03</div><h3>Belong in more than one place</h3><small>Tap to flip</small></div><div class="face b"><p>Fostered in Essex, rooted in Nigeria, and at home in Ghana since 2014. She learnt to live among others while being different but equal.</p></div></div></div>
+   <div class="flip"><div class="in2"><div class="face f"><div class="num">04</div><h3>Be the connector</h3><small>Tap to flip</small></div><div class="face b"><p>Her nicknames include ToyToy, T, Prada and The Connectpreneur. She is the second of fourteen and the one who keeps everyone woven together.</p></div></div></div>
+   <div class="flip"><div class="in2"><div class="face f"><div class="num">05</div><h3>Make people feel something</h3><small>Tap to flip</small></div><div class="face b"><p>Her favourite poet Maya Angelou said people forget what you did, but never how you made them feel. Toyin lives by it.</p></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="decades" style="background:var(--cream)">
+ <div class="wrap">
+  <div class="rev"><div class="kick">Six decades in a minute</div><h2>She did not arrive at 60 by accident</h2></div>
+  <div class="tl">
+   <div class="ev rev"><b class="y">1966</b><p>Born at 4.20am on a Wednesday, after two false starts on Christmas Eve and Boxing Day. She has been making an entrance ever since.</p></div>
+   <div class="ev rev"><b class="y">1976</b><p>Fostered in Essex. Athletics, netball, Motown on cassette and a talent for adapting to anywhere.</p></div>
+   <div class="ev rev"><b class="y">1996</b><p>The travelling years. Youth enterprise work, trade missions to Ghana, Nigeria and Sierra Leone, and in 2006, her 40th year, a ski trip to the US.</p></div>
+   <div class="ev rev"><b class="y">2014</b><p>Moves to Ghana and makes it home. Board work with children and young people follows.</p></div>
+   <div class="ev now rev"><b class="y">28 December 2026</b><p>Sixty. Her family gathers around her, and the cake finally gets to arrive on her actual day.</p></div>
+   <div class="ev next rev"><b class="y">5 April 2027</b><p>Jamaica. The next chapter starts with a beach, and you are invited to be in it.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="motion">
+ <div class="wrap">
+  <div class="rev center" style="text-align:center"><div class="kick">She does not sit still</div><h2>Toyin in <em>motion</em></h2>
+  <p style="font-size:19px;max-width:560px;margin:12px auto 0">Skiing, padel, football and Formula 1. Hover over a photo. If you keep up with her, you will have the best week of your year.</p></div>
+  <div class="polas rev">
+   <div class="pol"><img src="assets/ski.webp" alt="Skiing"><span>on the slopes</span></div>
+   <div class="pol"><img src="assets/padel.webp" alt="Padel"><span>padel night</span></div>
+   <div class="pol"><img src="assets/f1.webp" alt="Formula 1 fan zone"><span>F1 fan zone</span></div>
+   <div class="pol"><img src="assets/worldcup.webp" alt="Road to the World Cup"><span>road to the World Cup</span></div>
+   <div class="pol"><img src="assets/gold.webp" alt="Celebrating in gold"><span>dressed to celebrate</span></div>
+   <div class="pol"><img src="assets/podium.webp" alt="On stage"><span>on stage</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="quiz" id="quiz">
+ <div class="wrap" style="text-align:center">
+  <div class="rev"><div class="kick" style="color:var(--teal2)">Is this trip for you?</div><h2>Tap everything that <em>sounds like you</em></h2></div>
+  <div class="picks rev">
+   <button class="pick">I have not had a proper holiday in far too long</button>
+   <button class="pick">I keep saying “next year” to myself</button>
+   <button class="pick">I miss my family and friends and want real time with them</button>
+   <button class="pick">I run on caffeine and good intentions</button>
+   <button class="pick">I want to meet interesting people who lift me up</button>
+   <button class="pick">I love a good dance, a good meal and a good laugh</button>
+  </div>
+  <div id="verdict">Pick at least one. Be honest.</div>
+ </div>
+</section>
+
+<section class="trip" id="trip">
+ <div class="wrap">
+  <div class="rev"><div class="kick">The plan</div><h2>Seven days at the <em>Riu Ocho Rios</em></h2>
+   <p style="font-size:19px;max-width:660px;margin-top:14px">An all inclusive beachfront resort with pools, spa, entertainment and nightly shows. You only need to bring yourself and something red for Friday.</p></div>
+  <div class="cols rev">
+   <div class="card"><h3>The essentials</h3>
+    <div class="row"><span>Dates</span><b>5 to 11 April 2027</b></div>
+    <div class="row"><span>Length</span><b>7 days, 6 nights</b></div>
+    <div class="row"><span>Where</span><b>Ocho Rios, Jamaica</b></div>
+    <div class="row"><span>Hotel</span><b>Riu Ocho Rios, all inclusive</b></div>
+    <div class="row"><span>Hotel stay per person</span><b>£800 to £950</b></div>
+    <div class="row"><span>The big celebration</span><b>Friday 9 April</b></div>
+    <p class="note">Planning estimates, not confirmed quotations. Final group rates will be shared with confirmed guests.</p></div>
+   <div class="card calc"><h3>What will it cost me?</h3>
+    <div class="chips" id="chips"><button class="chip on" data-lo="1650" data-hi="2250">From the UK</button><button class="chip" data-lo="2050" data-hi="2750">From Ghana</button></div>
+    <div>Travellers</div>
+    <div class="stepper"><button id="minus" aria-label="Fewer travellers" style="width:auto;padding:0 16px;border-radius:99px;font-size:15px">Less</button><span id="pn">1</span><button id="plus" aria-label="More travellers" style="width:auto;padding:0 16px;border-radius:99px;font-size:15px">More</button></div>
+    <div class="price" id="price">£1,650 to £2,250</div>
+    <p style="font-size:15px">Estimated total including hotel, flights, excursions, transfers and spending money. Coming from elsewhere? Tell us in the form and we will work it out with you.</p></div>
+  </div>
+  <div class="rev" style="margin-top:34px"><h3 style="font-size:30px;color:var(--crimson)">Your seven days <span class="hand" style="color:var(--pink);font-size:28px">(swipe →)</span></h3></div>
+  <div class="days rev">
+   <div class="day"><small>Mon 5 Apr</small><h3>Land and exhale</h3><p>Arrival, welcome drinks and dinner. Shoes off.</p></div>
+   <div class="day"><small>Tue 6 Apr</small><h3>Do nothing</h3><p>Beach, spa and a day with no agenda.</p></div>
+   <div class="day"><small>Wed 7 Apr</small><h3>Waterfall day</h3><p>Dunn's River Falls adventure.</p></div>
+   <div class="day"><small>Thu 8 Apr</small><h3>Explore</h3><p>Blue Hole and Secret Falls.</p></div>
+   <div class="day big"><small>Fri 9 Apr</small><h3>Toyin at 60</h3><p>The big birthday celebration. Wear red if you own it.</p></div>
+   <div class="day"><small>Sat 10 Apr</small><h3>Slow and sweet</h3><p>Relaxation, shopping and leisure.</p></div>
+   <div class="day"><small>Sun 11 Apr</small><h3>Until next time</h3><p>Brunch, beach and departures.</p></div>
+  </div>
+  <p class="note">Suggested activities, to be confirmed.</p>
+  <div class="cols rev" style="margin-top:24px">
+   <div class="card"><h3>Getting there</h3>
+    <p style="margin-bottom:8px">Fly into Sangster International Airport, Montego Bay (MBJ).</p>
+    <div class="row"><span>From the UK</span><b>About 9 to 10 hours from Heathrow</b></div>
+    <div class="row"><span>From Ghana</span><b>About 17 to 21 hours via London</b></div>
+    <div class="row"><span>Another route</span><b>Malaka Air via Barbados</b></div>
+    <p class="note">Check visa and transit rules for your passport before you book.</p></div>
+   <div class="card"><h3>What is included</h3>
+    <div class="row"><span>Six nights all inclusive</span><b>✓</b></div>
+    <div class="row"><span>Airport transfers</span><b>✓</b></div>
+    <div class="row"><span>Birthday dinner and celebrations</span><b>✓</b></div>
+    <div class="row"><span>Optional excursions and island experiences</span><b>✓</b></div>
+    <p class="note">Flights and excursion costs are confirmed separately.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="join" id="join">
+ <div class="wrap" style="text-align:center">
+  <div class="rev"><div class="kick" style="color:var(--teal2)">Your move</div><h2>Say yes. <em>Future you</em> will say thank you.</h2>
+  <p style="font-size:19px;max-width:560px;margin:14px auto 0;color:#ffe2ae">Add your name, then commit £100 to hold your place. We will bring you into the WhatsApp group for hotel bookings, flights and every update.</p></div>
+  <div class="formcard rev" style="text-align:left">
+   <form id="tripForm">
+    <label for="name">Your name</label><input id="name" required>
+    <label for="email">Email</label><input id="email" type="email" required>
+    <label for="wa">WhatsApp number</label><input id="wa" type="tel" required placeholder="+233 ...">
+    <label for="from">Flying from</label>
+    <select id="from"><option>Ghana</option><option>United Kingdom</option><option>United States</option><option>Nigeria</option><option>Somewhere else</option></select>
+    <label for="num">How many of you are coming?</label>
+    <select id="num"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 or more</option></select>
+    <label for="msg">A message for Toyin (optional)</label><textarea id="msg" rows="3" placeholder="Tell her what you are most excited about"></textarea>
+    <button class="btn" type="submit">I am in, count me in</button>
+    <div class="ok" id="ok">You are on the list. Check your WhatsApp soon for the next steps. Start packing your sunscreen.</div>
+   </form>
+  </div>
+  <div class="rev" id="commit" style="margin:30px auto 0;max-width:620px;background:rgba(255,255,255,.08);border:2px dashed var(--gold2);border-radius:24px;padding:26px">
+   <div class="hand" style="font-size:34px;color:var(--gold2);line-height:1">Ready to lock it in?</div>
+   <p style="font-size:17px;margin:10px 0 16px;color:#ffe9c2">Commit <b>£100 per person</b> to show you are coming. It holds your place while final group rates are confirmed. Fill in the form above, then tap below to pay by card or mobile money.</p>
+   <button class="btn" id="payTrip" type="button">Commit £100 and hold my place</button>
+   <p id="payMsg" style="font-size:13px;margin-top:12px;color:#ffd9a0">Secure payment by Paystack. Your bank may show the amount in US dollars.</p></div>
+ </div>
+</section>
+
+<section id="faq" style="background:var(--cream)">
+ <div class="wrap">
+  <div class="rev center" style="text-align:center"><div class="kick">Before you ask</div><h2>Quick answers</h2></div>
+  <div class="faq rev">
+   <details><summary>I am nervous about travelling alone.</summary><p>You will not be alone for long. You are joining family and friends, and a WhatsApp group will connect confirmed guests so you can plan flights and swap tips together.</p></details>
+   <details><summary>Do I need a visa?</summary><p>It depends on your passport and your route. Check Jamaican entry rules, and any transit visa if you pass through the UK, Europe or the USA.</p></details>
+   <details><summary>What if I am not family?</summary><p>Toyin has said her invitation is for family and friends from the UK, Ghana and elsewhere. If she has brought you into her life, there is a place for you.</p></details>
+   <details><summary>When do I pay, and how much?</summary><p>A £100 per person commitment fee holds your place and shows you are coming. The balance and final group rates will be confirmed with all confirmed guests.</p></details>
+   <details><summary>What should I pack?</summary><p>Swimwear, comfortable shoes for the waterfalls, your best outfit for Friday night, and something red if you have it.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="give" id="give">
+ <div class="wrap giveg">
+  <div class="heart rev">❤️</div>
+  <div class="rev">
+   <div class="kick">Can't travel? Give anyway.</div>
+   <h2>Make her birthday <em>bigger</em> than one beach</h2>
+   <p style="font-size:18px;margin-top:14px">Toyin has spent years backing children and young people. If you cannot make the trip, or you simply want to add something to her day, give a gift in her honour and let it grow.</p>
+   <div class="amts" id="amts"><button>£20</button><button>£50</button><button>£100</button><button>£250</button></div>
+   <label for="gemail" style="color:var(--crimson)">Your email for the receipt</label><input id="gemail" type="email" placeholder="you@example.com" style="margin-bottom:14px"><button class="btn" id="payGive" type="button">Give in her honour</button><p id="giveMsg" class="note"></p>
+   <p class="note">The cause will be confirmed with Toyin before the site goes live.</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="hand">Sixty years of Toyin. Seven days of you.</div>
+ <div>Roots remembered. Stories shared. Generations connected.</div>
+ <div style="margin-top:14px;opacity:.7;font-size:13px">A birthday gift from Gloria Norvor · 28 December 2026</div>
+</footer>
+
+<script>
+/* ===== SETTINGS ===== */
+const PAYSTACK_PUBLIC_KEY = "";   // Paystack public key, starts with pk_live_
+const PAY_CURRENCY = "USD";       // Paystack does not accept GBP. USD or GHS.
+const GBP_RATE = 1.30;            // how many PAY_CURRENCY units equal £1
+const COMMIT_GBP = 100;           // commitment fee per person, shown in pounds
+const FORM_ENDPOINT = "";
+/* ==================== */
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* countdown to Jamaica */
+const target=new Date("2027-04-05T00:00:00+00:00").getTime();
+function tick(){let t=Math.max(0,target-Date.now());const d=Math.floor(t/864e5);t-=d*864e5;const h=Math.floor(t/36e5);t-=h*36e5;const m=Math.floor(t/6e4);t-=m*6e4;
+ $('d').textContent=d;$('h').textContent=h;$('m').textContent=m;$('s').textContent=Math.floor(t/1e3);}
+tick();setInterval(tick,1000);
+
+/* scroll reveal, progress bar, nav */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{
+ const h=document.documentElement;$('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+ $('nav').classList.toggle('solid',h.scrollTop>60);
+},{passive:true});
+
+/* before and after slider */
+const sun=$('sun'),sky=$('sky'),bf=$('before'),af=$('after');
+function mix(a,b,t){return Math.round(a+(b-a)*t)}
+function shift(){const t=sun.value/100;
+ bf.style.opacity=1-Math.min(1,t*1.6);af.style.opacity=Math.max(0,(t-.35)*1.6);
+ const c1=[36,12,18],c2=[255,150,90],c3=[15,163,160];
+ const top=t<.6?[mix(36,255,t/.6),mix(12,120,t/.6),mix(18,110,t/.6)]:[mix(255,15,(t-.6)/.4),mix(120,163,(t-.6)/.4),mix(110,160,(t-.6)/.4)];
+ const bot=t<.6?[mix(59,255,t/.6),mix(21,200,t/.6),mix(32,120,t/.6)]:[mix(255,127,(t-.6)/.4),mix(200,224,(t-.6)/.4),mix(120,212,(t-.6)/.4)];
+ sky.style.background=`linear-gradient(180deg,rgb(${top}),rgb(${bot}))`;
+ document.querySelector('.shift').classList.toggle('day',t>.72);
+}
+sun.addEventListener('input',shift);shift();
+
+/* flip cards */
+document.querySelectorAll('.flip').forEach(f=>f.addEventListener('click',()=>f.classList.toggle('on')));
+
+/* is it for you */
+const lines=["Pick at least one. Be honest.","Okay. That is a start. Keep going.","Two for two. This trip is looking at you.","Three. You are practically packed.","Four. Why are you still reading? Book it.","Five. You are the reason this trip exists.","All six. Toyin is already saving you a seat."];
+document.querySelectorAll('.pick').forEach(p=>p.addEventListener('click',()=>{p.classList.toggle('on');const n=document.querySelectorAll('.pick.on').length;$('verdict').textContent=lines[n];}));
+
+/* price calculator */
+let lo=1650,hi=2250,n=1;
+const fmt=x=>'£'+x.toLocaleString('en-GB');
+function price(){$('pn').textContent=n;$('price').textContent=fmt(lo*n)+' to '+fmt(hi*n)}
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');lo=+c.dataset.lo;hi=+c.dataset.hi;price()}));
+$('plus').addEventListener('click',()=>{n=Math.min(10,n+1);price()});
+$('minus').addEventListener('click',()=>{n=Math.max(1,n-1);price()});
+
+/* payments via Paystack */
+let giveGBP=50;
+document.querySelectorAll('#amts button').forEach((b,i)=>{b.addEventListener('click',()=>{document.querySelectorAll('#amts button').forEach(x=>x.classList.remove('on'));b.classList.add('on');giveGBP=+b.textContent.replace('£','')})});
+function loadPaystack(){return new Promise((res,rej)=>{if(window.PaystackPop)return res();const sc=document.createElement('script');sc.src='https://js.paystack.co/v2/inline.js';sc.onload=res;sc.onerror=rej;document.head.appendChild(sc)})}
+async function pay(email,gbp,kind,msgEl,extra){
+ if(!PAYSTACK_PUBLIC_KEY){msgEl.textContent='Payments switch on as soon as the Paystack key is added. This is the demo.';return}
+ if(!email){msgEl.textContent='Please add your email first.';return}
+ try{await loadPaystack()}catch(e){msgEl.textContent='Could not load the payment window. Please check your connection.';return}
+ const amount=Math.round(gbp*GBP_RATE*100);
+ new PaystackPop().newTransaction({key:PAYSTACK_PUBLIC_KEY,email:email,amount:amount,currency:PAY_CURRENCY,
+  metadata:Object.assign({kind:kind,gbp_amount:gbp},extra||{}),
+  onSuccess:t=>{msgEl.textContent='Payment received, thank you. Reference '+t.reference+'. A receipt is on its way.';burst(innerWidth/2,innerHeight/2)},
+  onCancel:()=>{msgEl.textContent='No problem. Your payment was not taken.'}});
+}
+$('payTrip').addEventListener('click',()=>{
+ const f=$('tripForm');if(!f.checkValidity()){f.reportValidity();return}
+ pay($('email').value,COMMIT_GBP*(+$('num').value||5),'trip_commitment',$('payMsg'),{name:$('name').value,whatsapp:$('wa').value,from:$('from').value,people:$('num').value});
+});
+$('payGive').addEventListener('click',()=>pay($('gemail').value,giveGBP,'birthday_gift',$('giveMsg'),{}));
+
+/* petals + confetti */
+const cv=$('petals'),cx=cv.getContext('2d');let W,H,parts=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}size();addEventListener('resize',size);
+const cols=['#ff5a78','#f0b429','#ffd36b','#c01c40','#ff8fa3'];
+function petal(burst,x,y){return{x:x??Math.random()*W,y:y??-20,r:6+Math.random()*9,vx:burst?(Math.random()-.5)*9:(Math.random()-.5)*.8,vy:burst?-4-Math.random()*7:.6+Math.random()*1.3,a:Math.random()*6,va:(Math.random()-.5)*.08,c:cols[Math.floor(Math.random()*cols.length)],life:burst?160:9999,sway:Math.random()*2}}
+const BASE=9;if(!reduce){for(let i=0;i<BASE;i++){const p=petal();p.y=Math.random()*H;p.r*=.75;parts.push(p)}}
+let fade=1;addEventListener('scroll',()=>{const h=document.documentElement;const pr=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight);fade=Math.max(.22,1-pr*1.4)},{passive:true});
+function draw(){cx.clearRect(0,0,W,H);
+ parts.forEach(p=>{p.x+=p.vx+Math.sin(p.y/60+p.sway)*.5;p.y+=p.vy;p.a+=p.va;if(p.life<9999){p.vy+=.18;p.life--}
+  cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.globalAlpha=p.life<9999?Math.min(1,p.life/40):fade*.5;cx.fillStyle=p.c;cx.beginPath();cx.ellipse(0,0,p.r,p.r*.55,0,0,7);cx.fill();cx.restore();});
+ parts=parts.filter(p=>p.life>0&&p.y<H+30);
+ while(!reduce&&parts.filter(p=>p.life>=9999).length<BASE){const q=petal();q.r*=.75;parts.push(q)}
+ requestAnimationFrame(draw)}
+draw();
+function burst(x,y){if(reduce)return;for(let i=0;i<90;i++)parts.push(petal(true,x,y))}
+
+/* form */
+$('tripForm').addEventListener('submit',async e=>{e.preventDefault();
+ const data={name:$('name').value,email:$('email').value,whatsapp:$('wa').value,from:$('from').value,people:$('num').value,note:$('msg').value,time:new Date().toISOString()};
+ if(FORM_ENDPOINT){try{await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:JSON.stringify(data)})}catch(err){}}
+ const r=e.submitter.getBoundingClientRect();burst(r.left+r.width/2,r.top);setTimeout(()=>burst(innerWidth*.3,innerHeight*.7),250);setTimeout(()=>burst(innerWidth*.7,innerHeight*.7),450);
+ $('ok').style.display='block';e.target.reset()});
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
